@@ -1,4 +1,4 @@
-# PH Healthcare System — Backend
+#Healthcare System — Backend
 
 REST API for a doctor-appointment platform: patients book consultations, doctors run them, admins manage the platform. This repo is the backend only.
 
@@ -36,7 +36,7 @@ cp .env.example .env
 Open `.env` and point `DATABASE_URL` at a Postgres database you can connect to:
 
 ```
-DATABASE_URL="postgresql://YOUR_USERNAME:YOUR_PASSWORD@localhost:5432/ph_healthcare?schema=public"
+DATABASE_URL="postgresql://YOUR_USERNAME:YOUR_PASSWORD@localhost:5432/healthcare_system?schema=public"
 ```
 
 The database doesn't need to exist beforehand — `prisma migrate dev` creates it. The other variables in `.env.example` are fine to leave as-is for local development; see [Environment variables](#environment-variables) for what each one does.
@@ -74,7 +74,7 @@ Confirm it's up:
 
 ```bash
 curl http://localhost:5000/
-# {"success":true,"message":"Welcome to PH Healthcare System Backend"}
+# {"success":true,"message":"Welcome to Healthcare System Backend"}
 ```
 
 ## Environment variables
@@ -255,3 +255,5 @@ The username or password in `DATABASE_URL` doesn't match a real role on your Pos
 
 **Login or register throws instead of returning a token**
 Check that `JWT_ACCESS_SECRET` and `JWT_REFRESH_SECRET` are actually set in your `.env` — `jsonwebtoken` throws if the signing secret is `undefined`, and this project doesn't validate environment variables on startup.
+#   H e a l t h c a r e - s y s t e m - i n d u s t r y - p r o j e c t  
+ 
